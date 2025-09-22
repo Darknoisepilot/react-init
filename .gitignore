@@ -50,3 +50,16 @@ Icon
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# Secrets
+.env.local
+
+# coverage
+/coverage
+
+# build output
+/build
+*.tsbuildinfo
+
+# Testing & debugging
+*/_playground
